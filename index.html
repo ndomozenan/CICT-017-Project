@@ -2,9 +2,6 @@
 <html>
 <head>
 <title>The Enchanted Page Bookstore 2026</title>
-<!-- ===== PHONE OPTIMIZATION META (NO DESIGN CHANGES, ONLY SCALING) ===== -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
 <style>
   /* ===== MODERN 2026 STYLE - SCALED DOWN ===== */
   body {
@@ -14,7 +11,6 @@
     margin: 0;
     padding: 0;
     line-height: 1.5;
-    overflow-x: hidden;
   }
 
   /* Smaller container */
@@ -22,9 +18,6 @@
     max-width: 1100px;  /* Reduced from 1300px */
     margin: 0 auto;
     padding: 15px 30px 40px;  /* Reduced padding */
-    overflow-x: hidden;
-    box-sizing: border-box;
-    width: 100%;
   }
 
   /* ===== HEADER - Smaller ===== */
@@ -39,7 +32,6 @@
     font-weight: 700;
     letter-spacing: -0.02em;
     text-shadow: 0 0 30px rgba(168, 139, 235, 0.3);
-    word-break: break-word;
   }
 
   .tagline {
@@ -98,7 +90,6 @@
     font-size: 1.05em;  /* Slightly smaller */
     color: #eef2ff;
     line-height: 1.6;
-    box-sizing: border-box;
   }
 
   /* ===== IMAGE GALLERY - FIXED: NO CROPPING ===== */
@@ -217,7 +208,6 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;  /* Reduced gap */
     box-shadow: 0 25px 40px -15px #000000, 0 0 30px #7a6bc140;
-    box-sizing: border-box;
   }
 
   .info-block {
@@ -261,7 +251,6 @@
     margin: 45px 0;  /* Reduced margin */
     text-align: center;
     box-shadow: 0 25px 50px -15px #000, 0 0 40px #7a6bc180;
-    box-sizing: border-box;
   }
 
   .testimonial p {
@@ -291,7 +280,6 @@
     text-align: center;
     margin: 45px 0;  /* Reduced margin */
     box-shadow: 0 25px 40px -15px #000;
-    box-sizing: border-box;
   }
 
   .newsletter h3 {
@@ -325,7 +313,6 @@
     font-size: 1em;  /* Reduced from 1.2em */
     outline: none;
     transition: all 0.3s;
-    box-sizing: border-box;
   }
 
   .newsletter-flex button {
@@ -378,108 +365,12 @@
     letter-spacing: 0.5px;
   }
 
-  /* ===== RESPONSIVE (PHONE-OPTIMIZED - NO DESIGN ALTERATIONS) ===== */
+  /* ===== RESPONSIVE ===== */
   @media (max-width: 900px) {
     h1 { font-size: 2.5em; }
     .grid-2, .feature-grid, .info-panel { grid-template-columns: 1fr; }
     .newsletter { border-radius: 30px; }
     .newsletter-flex { flex-direction: column; }
-  }
-  
-  /* Additional phone fine-tuning: ensures no overflow, keeps design intact, only makes content legible on small devices */
-  @media (max-width: 650px) {
-    .container {
-      padding: 12px 18px 30px;
-    }
-    h1 {
-      font-size: 2.2em;
-    }
-    .tagline {
-      font-size: 0.95em;
-      margin-bottom: 20px;
-    }
-    nav {
-      padding: 8px 15px;
-      gap: 6px;
-    }
-    nav a {
-      padding: 6px 12px;
-      font-size: 0.85em;
-    }
-    .story-card {
-      padding: 20px;
-      font-size: 0.98em;
-    }
-    .grid-2 {
-      gap: 15px;
-    }
-    .feature-grid {
-      gap: 12px;
-    }
-    .feature-item {
-      padding: 15px 10px;
-    }
-    .feature-icon {
-      font-size: 2em;
-    }
-    .feature-item h4 {
-      font-size: 1em;
-    }
-    .info-panel {
-      padding: 20px;
-      gap: 15px;
-    }
-    .info-block {
-      padding: 15px 10px;
-    }
-    .info-block h3 {
-      font-size: 1.3em;
-    }
-    .info-block p {
-      font-size: 0.95em;
-    }
-    .testimonial {
-      padding: 25px 20px;
-    }
-    .testimonial p {
-      font-size: 1.2em;
-    }
-    .newsletter {
-      padding: 25px 20px;
-    }
-    .newsletter h3 {
-      font-size: 1.8em;
-    }
-    .newsletter-flex input {
-      padding: 12px 18px;
-      font-size: 0.95em;
-    }
-    .newsletter-flex button {
-      padding: 12px 20px;
-      font-size: 1em;
-    }
-    footer {
-      flex-direction: column;
-      gap: 15px;
-      text-align: center;
-    }
-    .footer-logo {
-      font-size: 1.3em;
-    }
-    .social {
-      font-size: 1.5em;
-      gap: 12px;
-    }
-  }
-  
-  /* Ensure all elements respect box-sizing and no horizontal scroll */
-  * {
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-  
-  img, video, .image-frame, .video-cinema, .feature-item, .info-block, .story-card, .testimonial, .newsletter {
-    max-width: 100%;
   }
 </style>
 </head>
@@ -620,4 +511,3 @@
 
 </body>
 </html>
-```
